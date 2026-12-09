@@ -3,7 +3,7 @@
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
 main{max-width:760px;margin:0 auto;padding:24px 16px 64px}h1{font-size:1.5em;line-height:1.4}h2{font-size:1.15em;margin-top:2em;border-top:1px solid var(--line);padding-top:1em}
 a{color:var(--link);word-break:break-all}nav{font-size:.9em;color:var(--muted);margin-bottom:8px}ul.docs{padding-left:1.2em}footer{margin-top:48px;color:var(--muted);font-size:.85em}</style></head><body><main><nav><a href="./">《棋渡长夜》协议与政策</a></nav><h1>《棋渡长夜》隐私政策</h1>
-<p>版本：v4<br />
+<p>版本：v5<br />
 生效日期：2026 年 11 月 27 日</p>
 <p>开发者：朱煜箐（个人开发者）<br />
 个人信息保护负责人：朱煜箐<br />
@@ -15,14 +15,15 @@ a{color:var(--link);word-break:break-all}nav{font-size:.9em;color:var(--muted);m
 <p>游戏没有自己的服务器。下面 1～3 项只保存在你的设备上，不会上传；第 4 项的账号标识会交给 TapSDK 用于实名和防沉迷检查，见第三部分；第 5 项只在蓝牙对战时处理，附近搜房设备和加入房间的手机可收到下列对应信息。</p>
 <ol>
 <li><strong>游戏进度</strong>：剧情和教学进度、结算记录、金币和棋盘皮肤、每日残局与挑战记录、成就，用来保存你的进度。正在下的那一盘不保存，退出或被防沉迷结束后需要重新开始。</li>
-<li><strong>设置</strong>：字号、音效、震动等，用来记住你的选择。</li>
+<li><strong>设置</strong>：字号、音效、震动、个性化广告等，用来记住你的选择。</li>
 <li><strong>同意记录</strong>：你同意的协议版本和同意时间，用来确认你同意过当前版本。</li>
 <li><strong>登录状态</strong>：TapTap 登录后，游戏只读取 TapTap 返回的账号标识（openId）和认证结果，用来判断能否进入游戏。游戏不读取、不保存你的姓名、身份证号码、证件照片，也拿不到你登录 TapTap 时填写的手机号码和短信验证码。</li>
 <li><strong>蓝牙对战数据</strong>：只在你主动点“建房”或“加入”后处理，包括用于搜房和连接的临时蓝牙标识。建房后，附近设备搜房时可以看到临时房号。加入房间后，双方点“确认码一致”前，两台手机会通过蓝牙交换握手信息，房主的手机先发出确认码和断线恢复凭据。双方确认后才交换棋步及悔棋、和棋、认输请求。连接状态、确认码和断线恢复凭据只保存在内存中，单局结束后等待再来一局时仍会保留，离开蓝牙房间、关闭会话或连接超时后清除。上述蓝牙数据不经过服务器、不上传互联网。</li>
 </ol>
-<p>游戏不收集通讯录、定位、相册、麦克风、摄像头、支付信息或广告标识。蓝牙对战不读取、不推断你的位置。</p>
+<p>游戏不收集通讯录、定位、相册、麦克风、摄像头或支付信息。蓝牙对战不读取、不推断你的位置。TapADN SDK 处理的广告相关数据见第三部分。</p>
 <p>本机保存的进度、设置和同意记录会保留到你卸载游戏或清除本地数据。你可以在“设置 → 隐私与协议 → 清除本地数据”中删除它们。</p>
-<h2>三、第三方服务：TapSDK</h2>
+<h2>三、第三方服务</h2>
+<h3>TapSDK</h3>
 <ul>
 <li><strong>名称</strong>：TapSDK 4.11.0（基础、登录、合规认证模块；安装包内附带更新模块，但当前版本不调用它）</li>
 <li><strong>提供方</strong>：易玩（上海）网络科技有限公司</li>
@@ -40,14 +41,27 @@ a{color:var(--link);word-break:break-all}nav{font-size:.9em;color:var(--muted);m
 <li>实名信息在 TapTap 的页面里填写和核验，由 TapTap 按它的隐私政策处理，游戏拿不到这些原始信息。</li>
 <li>游戏关闭了 TapSDK 的自动事件上报和广告标识收集。</li>
 </ul>
+<h3>第三方 SDK：TapADN SDK</h3>
+<ul>
+<li><strong>合作方</strong>：上海艾得蒽数字科技有限公司。</li>
+<li><strong>涉及个人信息</strong>：设备标识符（Android ID、OAID 等）、IP 地址、设备品牌和型号、系统版本、屏幕信息、语言和时区、网络状态、应用包名和版本、广告交互数据、崩溃和性能数据等。</li>
+<li><strong>使用目的</strong>：广告投放与监测归因、反作弊、统计分析，以及改善广告服务的稳定性。</li>
+<li><strong>使用场景与收集方式</strong>：在国内安卓版，你同意本政策后，主动点击“看视频”时游戏才会初始化 TapADN SDK 并请求激励视频，相关信息由 SDK 自行采集。广告只在你主动点击时播放，不影响正常游玩。</li>
+<li><strong>权限与采集范围</strong>：本应用未给 TapADN SDK 开启定位、电话状态、软件列表权限，SDK 不会通过本应用获取这些信息。旧版安卓蓝牙对战所需的位置权限仅用于蓝牙扫描。</li>
+<li><strong>广告设置</strong>：你可在“设置 → 隐私与协议”关闭个性化广告。关闭后广告数量不变，相关度可能降低。</li>
+<li><strong>TapADN SDK 隐私政策</strong>：<a href="https://ssp.dirichlet.cn/docs/agreement/">https://ssp.dirichlet.cn/docs/agreement/</a></li>
+</ul>
 <h2>四、游戏用到的权限</h2>
 <ul>
-<li><strong>访问网络</strong>：登录 TapTap、实名认证</li>
+<li><strong>访问网络</strong>：登录 TapTap、实名认证，以及在你主动点击后请求激励视频</li>
 <li><strong>获取网络状态</strong>：判断有没有联网，没网时提示你</li>
 <li><strong>震动</strong>：落子和结算时的震动反馈，可以在设置里关掉</li>
 <li><strong>附近设备（蓝牙）</strong>：仅用于蓝牙面对面对战。安卓 12 及以上申请“附近设备”权限（扫描、连接、广播），并声明不用于定位；安卓 11 及以下系统要求蓝牙扫描时同时授予“位置”权限，游戏只在你点“加入”时申请，不获取、不推断位置。只在你点“建房”或“加入”时才申请；拒绝后仍可正常使用其他所有玩法。</li>
 </ul>
-<p>游戏不申请安装应用的权限。</p>
+<ul>
+<li><strong>请求安装应用</strong>：由 TapADN SDK 声明，仅用于你主动选择安装广告中的应用。</li>
+<li><strong>设备广告标识相关权限</strong>：TapADN SDK 用于适配不同设备上的 OAID 服务。</li>
+</ul>
 <h2>五、未成年人</h2>
 <p>未满十四周岁的儿童，请让家长或其他监护人先阅读本政策和《儿童个人信息保护规则》，由监护人同意后再使用。详见《儿童个人信息保护规则》。</p>
 <p>未成年人的游戏时段和时长，按国家防沉迷规定由 TapTap 合规认证控制。</p>
